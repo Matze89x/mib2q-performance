@@ -75,6 +75,10 @@ The OBD identifiers and conversions in `docs/05` and `beispiel/layout.json` come
 
 In cooperation with DEB and LuKa_dev. Free software for the community - must NEVER be sold.
 
+## Support
+
+If this helps you, you can support me on [Ko-fi](https://ko-fi.com/matze89x). Voluntary; everything here stays free.
+
 This project is not affiliated with Audi or Volkswagen. Names and trademarks mentioned belong to their owners.
 
 ## English summary
@@ -161,6 +165,10 @@ Die OBD-Kennungen und Umrechnungen in `docs/05` und `beispiel/layout.json` stamm
 ## Mitwirkende
 
 In cooperation with DEB and LuKa_dev. Free software for the community - must NEVER be sold.
+
+## Unterstützen
+
+Wenn es dir hilft, kannst du mich auf [Ko-fi](https://ko-fi.com/matze89x) unterstützen. Freiwillig, alles hier bleibt kostenlos.
 
 Dieses Projekt ist nicht mit Audi oder Volkswagen verbunden. Genannte Namen und Marken gehören ihren Inhabern.
 
