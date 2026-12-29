@@ -1,0 +1,116 @@
+{
+  "format": "performance-layout",
+  "version": 1,
+  "title": "Performance",
+  "background": "original",
+  "pages": [
+    {
+      "title": "Sportmodus",
+      "type": "values",
+      "mode": "free",
+      "items": [],
+      "elements": [
+        {"type": "boost", "x": 686, "y": 284, "w": 300, "h": 108, "value": "boost", "label": "", "min": 0, "max": 2, "unit": "bar"},
+        {"type": "gmeter", "x": 375, "y": 126, "w": 275, "h": 275, "full": 0.6, "showMax": true, "title": false},
+        {"type": "ring", "x": 95, "y": 101, "w": 209, "h": 266, "value": "brake", "label": "Bremsdruck", "min": 0, "max": 100, "unit": "bar", "scale": 1, "under": false, "ly": -14},
+        {"type": "ring", "x": 720, "y": 101, "w": 209, "h": 266, "value": "pedal", "label": "Gaspedal", "min": 0, "max": 100, "unit": "%", "scale": 1, "ly": -14, "under": false},
+        {"type": "heading", "x": 450, "y": 94, "w": 300, "h": 32, "label": "G - Meter"}
+      ]
+    },
+    {
+      "title": "Service & AdBlue",
+      "type": "values",
+      "mode": "free",
+      "items": [],
+      "elements": [
+        {"type": "row", "x": 152, "y": 99, "w": 720, "h": 32, "value": "kombi.oil_km", "label": "Ölwechsel in", "min": 0, "max": 0, "unit": "km"},
+        {"type": "row", "x": 152, "y": 161, "w": 720, "h": 32, "value": "kombi.oil_days", "label": "Ölwechsel spätestens in", "min": 0, "max": 0, "unit": "Tage"},
+        {"type": "row", "x": 152, "y": 223, "w": 720, "h": 32, "value": "kombi.service_km", "label": "Service in", "min": 0, "max": 0, "unit": "km"},
+        {"type": "row", "x": 152, "y": 285, "w": 720, "h": 32, "value": "kombi.service_days", "label": "Service spätestens in", "min": 0, "max": 0, "unit": "Tage"},
+        {"type": "row", "x": 152, "y": 347, "w": 720, "h": 32, "value": "car.adblue_km", "label": "AdBlue reicht", "min": 0, "max": 0, "unit": "km"}
+      ]
+    },
+    {
+      "title": "Öl & weitere Werte",
+      "type": "values",
+      "mode": "free",
+      "items": [],
+      "elements": [
+        {"type": "row", "x": 152, "y": 99, "w": 720, "h": 32, "value": "gearoil", "label": "Getriebeöl", "min": 0, "max": 0, "unit": "°C"},
+        {"type": "row", "x": 152, "y": 161, "w": 720, "h": 32, "value": "car.oil_level", "label": "Ölstand (Stufe)", "min": 0, "max": 0, "unit": ""},
+        {"type": "row", "x": 152, "y": 223, "w": 720, "h": 32, "value": "car.adblue_level", "label": "AdBlue-Stand", "min": 0, "max": 0, "unit": "%"},
+        {"type": "row", "x": 152, "y": 285, "w": 720, "h": 32, "value": "wheel", "label": "Lenkwinkel", "min": 0, "max": 0, "unit": "°"},
+        {"type": "row", "x": 152, "y": 347, "w": 720, "h": 32, "value": "kombi.daily_km", "label": "Tagesschnitt", "min": 0, "max": 0, "unit": "km"}
+      ]
+    },
+    {
+      "title": "Partikelfilter (OBD)",
+      "type": "values",
+      "mode": "free",
+      "items": [],
+      "elements": [
+        {"type": "row", "x": 152, "y": 99, "w": 720, "h": 32, "value": "obd:221ABE", "label": "Ruß gemessen", "min": 0, "max": 0, "unit": "g"},
+        {"type": "row", "x": 152, "y": 161, "w": 720, "h": 32, "value": "obd:222609", "label": "Ruß berechnet", "min": 0, "max": 0, "unit": "g"},
+        {"type": "row", "x": 152, "y": 223, "w": 720, "h": 32, "value": "obd:221ABD", "label": "Ölasche", "min": 0, "max": 0, "unit": "g"},
+        {"type": "row", "x": 152, "y": 285, "w": 720, "h": 32, "value": "obd:2211B2", "label": "Abgas vor Filter", "min": 0, "max": 0, "unit": "°C"},
+        {"type": "row", "x": 152, "y": 347, "w": 720, "h": 32, "value": "obd:2210F9", "label": "Abgas nach Filter", "min": 0, "max": 0, "unit": "°C"}
+      ]
+    },
+    {
+      "title": "Regeneration (OBD)",
+      "type": "values",
+      "mode": "free",
+      "items": [],
+      "elements": [
+        {"type": "row", "x": 152, "y": 99, "w": 720, "h": 32, "value": "obd:221ABA", "label": "Strecke seit Regeneration", "min": 0, "max": 0, "unit": "km"},
+        {"type": "row", "x": 152, "y": 161, "w": 720, "h": 32, "value": "obd:221AC3", "label": "Stunden seit Regeneration", "min": 0, "max": 0, "unit": "h", "formula": "value|round(1)"},
+        {"type": "row", "x": 152, "y": 223, "w": 720, "h": 32, "value": "obd:221AC1", "label": "Diesel seit Regeneration", "min": 0, "max": 0, "unit": "l"},
+        {"type": "row", "x": 152, "y": 285, "w": 720, "h": 32, "value": "obd:221AC9", "label": "Abgebrochene Versuche", "min": 0, "max": 0, "unit": ""},
+        {"type": "row", "x": 152, "y": 347, "w": 720, "h": 32, "value": "obd.battery_v", "label": "Spannung am Stecker", "min": 0, "max": 0, "unit": "V"}
+      ]
+    },
+    {
+      "title": "Fehlerspeicher",
+      "type": "faults",
+      "mode": "auto",
+      "items": [],
+      "elements": []
+    },
+    {
+      "title": "Einstellungen",
+      "type": "menu",
+      "rows": [
+        {"type": "heading", "label": "Anzeige"},
+        {"type": "switch", "label": "OBD anzeigen", "key": "obd.show"},
+        {"type": "heading", "label": "OBD-Stecker"},
+        {"type": "select", "label": "Adresse des Steckers", "key": "plug.addr_mode"},
+        {"type": "ip", "label": "IP-Adresse", "key": "plug.ip"},
+        {"type": "select", "label": "Stecker suchen", "key": "plug.search"},
+        {"type": "number", "label": "Stecker: Wartezeit", "key": "plug.delay"},
+        {"type": "number", "label": "Stecker: neu suchen alle", "key": "plug.interval"},
+        {"type": "number", "label": "Stecker: Suchdauer", "key": "plug.duration"},
+        {"type": "info", "label": "Stecker: Status", "key": "plug.status"},
+        {"type": "info", "label": "Stecker: Details", "key": "plug.detail"},
+        {"type": "info", "label": "Stecker: Adresse", "key": "plug.address"},
+        {"type": "info", "label": "Stecker: letzter Wert", "key": "plug.last"},
+        {"type": "action", "label": "Stecker neu verbinden", "key": "plug.reconnect"},
+        {"type": "action", "label": "Stecker trennen", "key": "plug.disconnect"},
+        {"type": "action", "label": "Fehlercodes suchen", "key": "diag.read"},
+        {"type": "info", "label": "Stand der Fehlersuche", "key": "diag.state"},
+        {"type": "heading", "label": "Höchstwerte"},
+        {"type": "info", "label": "Max. G beim Gasgeben", "key": "peak.g_up"},
+        {"type": "info", "label": "Max. G beim Bremsen", "key": "peak.g_down"},
+        {"type": "info", "label": "Max. G nach links", "key": "peak.g_left"},
+        {"type": "info", "label": "Max. G nach rechts", "key": "peak.g_right"},
+        {"type": "info", "label": "Höchster Ladedruck", "key": "peak.boost"},
+        {"type": "info", "label": "Höchstes Getriebeöl", "key": "peak.gearoil"},
+        {"type": "action", "label": "Höchstwerte löschen", "key": "peak.reset"},
+        {"type": "heading", "label": "Allgemein"},
+        {"type": "action", "label": "Einstellungen zurücksetzen", "key": "settings.reset"}
+      ],
+      "mode": "auto",
+      "items": [],
+      "elements": []
+    }
+  ]
+}

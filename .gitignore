@@ -1,0 +1,12 @@
+.DS_Store
+._*
+*.class
+*.jar
+*.cfg
+vendor/
+*.jxe
+java_patch/
+decompiliert/
+build/
+*.kzb
+*.log
