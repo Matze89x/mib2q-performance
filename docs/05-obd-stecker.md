@@ -160,9 +160,9 @@ Calculation, unless stated otherwise: **all data bytes as one number** (most sig
 | km since regeneration | `221ABA` | 0.1 | `05DC` -> 150.0 |
 | Liters since regeneration | `221AC1` | 0.01 | `03E8` -> 10.0 |
 | Hours since regeneration | `221AC3` | 0.001953125 | `0A00` -> 5.0 |
-| Oil ash (g) | `221ABD` | 0.0000011921 | `01000000` -> 20.0 |
+| Oil ash (g) | `221ABD` | 0.00000011921 | `01000000` -> 2.0 |
 
-- The factors have only been roughly checked. Oil ash: `1.1921e-6` fit on the test vehicle, other sources give `1.1921e-7` (factor of 10). Compare with a second tester before use.
+- The factors have only been roughly checked. Oil ash: `1.1921e-7` fits the test vehicle (about 5 g). An earlier version of this page said `1.1921e-6`, which is ten times too large. Compare with a second tester before use.
 - `221ABE` is **signed** (2 bytes): with an empty filter a small negative value comes back (e.g. `FFF6` = -0.1 g). Clamp to 0.
 
 ### Standard OBD, 7E0
@@ -393,9 +393,9 @@ Rechnung, wenn nichts anderes steht: **alle Datenbytes als eine Zahl** (höchste
 | km seit Regeneration | `221ABA` | 0.1 | `05DC` -> 150,0 |
 | Liter seit Regeneration | `221AC1` | 0.01 | `03E8` -> 10,0 |
 | Stunden seit Regeneration | `221AC3` | 0.001953125 | `0A00` -> 5,0 |
-| Ölasche (g) | `221ABD` | 0.0000011921 | `01000000` -> 20,0 |
+| Ölasche (g) | `221ABD` | 0.00000011921 | `01000000` -> 2,0 |
 
-- Die Faktoren sind nur grob geprüft. Ölasche: am Testfahrzeug passte `1.1921e-6`, andere Quellen nennen `1.1921e-7` (Faktor 10). Vor Gebrauch mit einem zweiten Tester vergleichen.
+- Die Faktoren sind nur grob geprüft. Ölasche: `1.1921e-7` passt am Testfahrzeug (etwa 5 g). Ein früherer Stand dieser Seite nannte `1.1921e-6`, das ist zehnmal zu groß. Vor Gebrauch mit einem zweiten Tester vergleichen.
 - `221ABE` ist **mit Vorzeichen** (2 Byte): Bei leerem Filter kommt ein kleiner negativer Wert (z. B. `FFF6` = -0,1 g). Auf 0 begrenzen.
 
 ### Standard-OBD, 7E0
