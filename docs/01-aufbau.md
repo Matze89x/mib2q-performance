@@ -10,7 +10,7 @@ Markers:
 - **[desktop-tested only]** = desktop-tested only (tests, or read in the firmware)
 - **[assumption]** = a supposition, not proven
 
-"The reference" means the jar this guide was derived from; it is not included. Its latest version **as a whole has never run in the car**. **[car]** refers to the technique as it ran in earlier versions. Class names such as `FsScreen` are those of the reference; [`../vorlage/`](../vorlage/) contains only part of them. The package is called `org.mib2q.performance`.
+"The reference" means the jar this guide was derived from; it is not included. At the time of writing (29 December 2026) its latest version as a whole had not run in the car; later it did, see [document 10](10-neuer-stand.md). **[car]** refers to the technique as it ran in earlier versions. Class names such as `FsScreen` are those of the reference; [`../vorlage/`](../vorlage/) contains only part of them. The package is called `org.mib2q.performance`.
 
 ## 1. In short
 
@@ -203,7 +203,7 @@ Kennzeichen:
 - **[Rechner]** = nur am Rechner geprüft (Tests oder in der Firmware gelesen)
 - **[Vermutung]** = Annahme, nicht belegt
 
-"Vorbild" heißt die Jar, aus der diese Anleitung entstanden ist; sie liegt nicht bei. Ihr letzter Stand ist **als Ganzes noch nie im Auto gelaufen**. **[Auto]** bezieht sich auf die Technik, wie sie in früheren Ständen lief. Klassennamen wie `FsScreen` sind die des Vorbilds; in [`../vorlage/`](../vorlage/) liegt nur ein Teil davon. Das Paket heißt `org.mib2q.performance`.
+"Vorbild" heißt die Jar, aus der diese Anleitung entstanden ist; sie liegt nicht bei. Beim Schreiben (29.12.2026) war ihr letzter Stand als Ganzes noch nicht im Auto gelaufen; später schon, siehe [Dokument 10](10-neuer-stand.md). **[Auto]** bezieht sich auf die Technik, wie sie in früheren Ständen lief. Klassennamen wie `FsScreen` sind die des Vorbilds; in [`../vorlage/`](../vorlage/) liegt nur ein Teil davon. Das Paket heißt `org.mib2q.performance`.
 
 ## 1. Kurz gesagt
 

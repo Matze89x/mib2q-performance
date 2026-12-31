@@ -12,7 +12,7 @@ Test unit: only MHI2Q_ER_AUG22_P5092 (MU1329), Audi A4 B9 2.0 TDI. "Reference ja
 - **[desktop-tested only]** – built, tested or looked up in the bytecode, never confirmed in the car.
 - **[assumption]** – a conclusion or assumption.
 
-The latest version has **never yet run in the car**.
+The state described here as "latest version" is from 29 December 2026. Later versions ran in the car, see [document 10](10-neuer-stand.md).
 
 ## Overview
 
@@ -198,7 +198,7 @@ Testgerät: nur MHI2Q_ER_AUG22_P5092 (MU1329), Audi A4 B9 2.0 TDI. "Vorbild" hei
 - **[nur am Rechner geprüft]** – gebaut, getestet oder im Bytecode nachgelesen, nie im Auto bestätigt.
 - **[Vermutung]** – Schluss oder Annahme.
 
-Der neueste Stand lief **noch nie im Auto**.
+Der hier "neueste Stand" genannte ist vom 29.12.2026. Spätere Stände liefen im Auto, siehe [Dokument 10](10-neuer-stand.md).
 
 ## Überblick
 

@@ -92,14 +92,14 @@ Attributes 3 and 4 of `DSICarVehicleStates` belong to the vehicle identification
 |---|---|---|---|---|
 | Engine speed | `engineSpeed` | rpm | yes | [car] |
 | Speed (displayed / true) | `vehicleSpeed.speedValue`, `realVehicleSpeed` | object with its own unit | yes | [car], unit [assumption] km/h |
-| Longitudinal acceleration | `longitudinalAcceleration` | m/s², g = value / 9.81 | yes | [car], unit and sign [assumption] |
-| Lateral acceleration | `lateralAcceleration` | m/s² | yes | as above |
+| Longitudinal acceleration | `longitudinalAcceleration` | m/s², g = value / 9.81 | yes | [car] |
+| Lateral acceleration | `lateralAcceleration` | already in g (steps of 0.16 / 9.81) | yes | [car] |
 | Yaw rate | `yawRate` | unknown | yes | [car], not used |
 | Boost pressure "absolute" | `absChargingAirPressure` (float) | bar assumed | option yes, 0.0 at idle | see 5.2 |
 | Boost pressure relative | `relChargingAirPressure` (byte) | scale open, the factory display calculates 0 to 100 | yes | [car] option, scale [assumption] |
 | Accelerator pedal | `acceleratorPosition` (byte, with `& 0xff`) | % assumed | yes | [car], unit [assumption] |
 | Brake pressure | `brakePressure` | bar assumed | yes | [car], unit [assumption] |
-| Steering angle | `wheelAngle` | degrees assumed | yes | [car], unit and direction [assumption] |
+| Steering angle | `wheelAngle` | degrees assumed, positive = left | yes | [car], unit [assumption] |
 | Power | `currentOutputPower` | kW assumed | **no** | [car] |
 | Torque | `currentTorque` | Nm assumed | **no** | [car] |
 | Torque distribution, all-wheel-drive torque, wheel speeds, ESP, shift light | - | - | **no** | [car] |
@@ -162,7 +162,7 @@ On the test car, DPF values, engine oil temperature, 12 V voltage, power/torque 
 
 ### 5.1 G-meter: sign
 
-- The data object states no unit. m/s² is an assumption. **[assumption]**
+- The data object states no unit. On the test car longitudinal comes in m/s², lateral already in g. **[car]**
 - Assumption for the raw values: longitudinal + = accelerating, lateral + = to the right. **[assumption]**
 - Recommendation: like the instrument cluster, draw the dot towards where you are being pushed (braking = up, accelerating = down). The number keeps + = accelerating. **[desktop-tested only]**
 - Provide both signs as constants (`LON_SIGN`, `LAT_SIGN`) and check them in the car: pull away, brake, left bend, right bend.
@@ -313,14 +313,14 @@ Die Attribute 3 und 4 von `DSICarVehicleStates` gehören zur Fahrgestellnummer. 
 |---|---|---|---|---|
 | Drehzahl | `engineSpeed` | 1/min | ja | [Auto] |
 | Tempo (Anzeige / echt) | `vehicleSpeed.speedValue`, `realVehicleSpeed` | Objekt mit eigener Einheit | ja | [Auto], Einheit [Vermutung] km/h |
-| Längsbeschleunigung | `longitudinalAcceleration` | m/s², g = Wert / 9,81 | ja | [Auto], Einheit und Vorzeichen [Vermutung] |
-| Querbeschleunigung | `lateralAcceleration` | m/s² | ja | wie oben |
+| Längsbeschleunigung | `longitudinalAcceleration` | m/s², g = Wert / 9,81 | ja | [Auto] |
+| Querbeschleunigung | `lateralAcceleration` | schon in g (Schritte von 0,16 / 9,81) | ja | [Auto] |
 | Gierrate | `yawRate` | unbekannt | ja | [Auto], nicht verwendet |
 | Ladedruck "absolut" | `absChargingAirPressure` (float) | bar angenommen | Option ja, im Leerlauf 0,0 | siehe 5.2 |
 | Ladedruck relativ | `relChargingAirPressure` (byte) | Skala offen, Serienanzeige rechnet 0 bis 100 | ja | [Auto] Option, Skala [Vermutung] |
 | Gaspedal | `acceleratorPosition` (byte, mit `& 0xff`) | % angenommen | ja | [Auto], Einheit [Vermutung] |
 | Bremsdruck | `brakePressure` | bar angenommen | ja | [Auto], Einheit [Vermutung] |
-| Lenkwinkel | `wheelAngle` | Grad angenommen | ja | [Auto], Einheit und Richtung [Vermutung] |
+| Lenkwinkel | `wheelAngle` | Grad angenommen, positiv = links | ja | [Auto], Einheit [Vermutung] |
 | Leistung | `currentOutputPower` | kW angenommen | **nein** | [Auto] |
 | Drehmoment | `currentTorque` | Nm angenommen | **nein** | [Auto] |
 | Momentverteilung, Allradmoment, Radgeschwindigkeiten, ESP, Schaltblitz | - | - | **nein** | [Auto] |
@@ -383,7 +383,7 @@ DPF-Werte, Motoröltemperatur, 12-V-Spannung, Leistung/Drehmoment und der Fehler
 
 ### 5.1 G-Meter: Vorzeichen
 
-- Das Datenobjekt nennt keine Einheit. m/s² ist eine Annahme. **[Vermutung]**
+- Das Datenobjekt nennt keine Einheit. Auf dem Testauto kommt längs in m/s², quer schon in g. **[Auto]**
 - Annahme der Rohwerte: längs + = beschleunigen, quer + = nach rechts. **[Vermutung]**
 - Empfehlung: den Punkt wie das Kombiinstrument dorthin zeichnen, wohin es einen drückt (Bremsen = oben, Gasgeben = unten). Die Zahl behält + = beschleunigen. **[Rechner]**
 - Beide Vorzeichen als Konstanten (`LON_SIGN`, `LAT_SIGN`) vorsehen und im Auto prüfen: anfahren, bremsen, Linkskurve, Rechtskurve.

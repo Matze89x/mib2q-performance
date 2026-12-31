@@ -30,6 +30,7 @@ This is **not a ready-made jar** and not an installation package. No Audi files 
 | [docs/07-seiten-und-versuche.md](docs/07-seiten-und-versuche.md) | pages that were tried, and dead ends |
 | [docs/08-bauen-testen-installieren.md](docs/08-bauen-testen-installieren.md) | building, testing, installing via SD card |
 | [docs/09-layout-und-editor.md](docs/09-layout-und-editor.md) | layout format and page editor |
+| [docs/10-neuer-stand.md](docs/10-neuer-stand.md) | **new, 31 Dec 2026:** pages, DSI values per page, how to build wheel, list, header, bars; corrections |
 | [vorlage/](vorlage/README.md) | Java building blocks and two short tests |
 | [beispiel/layout.json](beispiel/layout.json) | example of a page design |
 
@@ -46,10 +47,11 @@ The documents state **tested in the car** ([car]), **desktop-tested only** ([des
 - round gauges, G-meter page, settings list, each with display errors
 - OBD2 adapter in the hotspot: voltage, DPF values, search for control units
 - installing and updating via an SD card menu
+- the reference jar in its current form (31 December 2026): the pages, the settings in the MMI's menu list, the images after a restart, see [docs/10](docs/10-neuer-stand.md)
 
 **Desktop-tested only:**
 
-- the last state of the reference jar as a whole: **never ran in the car**
+- the last fix of the reference jar (the wheel on the settings pages) and the look of the drop-down field
 - the source code in `vorlage/`: compiled and checked with two short tests, **never in the car**
 - later corrections to the display, fault memory page, fault search with flow control
 - protective locks (never triggered in the car), "Previous version" and "Uninstall"
@@ -58,7 +60,7 @@ The documents state **tested in the car** ([car]), **desktop-tested only** ([des
 
 - any other firmware and any other vehicle
 - way back if the user interface no longer starts
-- signs and units of some values (e.g. G-meter, boost pressure)
+- unit and scale of boost pressure, signs of the raw G values
 - open problem: with the jar loaded, the MMI switched off about 6 seconds later after the door was opened. Cause unknown.
 
 ## Principles
@@ -85,7 +87,7 @@ This project is not affiliated with Audi or Volkswagen. Names and trademarks men
 
 Notes and Java building blocks (documentation in German) for building your **own** jar, with the help of an AI, that adds a "Performance" menu (live gauges, G-meter, DPF/oil values, read-only fault reader, settings) to an Audi MIB2 High head unit. No ready-made jar and no Audi files are included.
 
-**Warning:** a faulty jar can brick the infotainment system. Use at your own risk. Tested on a single unit only (MHI2Q_ER_AUG22_P5092, MU1329, Audi A4 B9 2.0 TDI). Earlier versions ran in the car; the newest source and the template code here have only been checked on a computer. Read-only by design: no clearing of fault codes. OBD identifiers and formulas largely come from OBDb (CC BY-SA 4.0), shortened and rearranged.
+**Warning:** a faulty jar can brick the infotainment system. Use at your own risk. Tested on a single unit only (MHI2Q_ER_AUG22_P5092, MU1329, Audi A4 B9 2.0 TDI). The reference jar ran in the car (31 December 2026); the template code here has only been checked on a computer. Everything published here is read-only by design: no clearing of fault codes. OBD identifiers and formulas largely come from OBDb (CC BY-SA 4.0), shortened and rearranged.
 
 In cooperation with DEB and LuKa_dev. Free software for the community - must NEVER be sold.
 
@@ -121,6 +123,7 @@ Das ist **keine fertige Jar** und kein Installationspaket. Audi-Dateien liegen n
 | [docs/07-seiten-und-versuche.md](docs/07-seiten-und-versuche.md) | probierte Seiten und Sackgassen |
 | [docs/08-bauen-testen-installieren.md](docs/08-bauen-testen-installieren.md) | bauen, testen, per SD-Karte installieren |
 | [docs/09-layout-und-editor.md](docs/09-layout-und-editor.md) | Layout-Format und Seiten-Editor |
+| [docs/10-neuer-stand.md](docs/10-neuer-stand.md) | **neu, 31.12.2026:** Seiten, DSI-Werte je Seite, Bau von Rad, Liste, Kopfzeile, Balken; Korrekturen |
 | [vorlage/](vorlage/README.md) | Java-Bausteine und zwei kurze Tests |
 | [beispiel/layout.json](beispiel/layout.json) | Beispiel für ein Seiten-Design |
 
@@ -137,10 +140,11 @@ In den Dokumenten steht **im Auto erprobt** ([Auto]), **nur am Rechner geprüft*
 - Rundinstrumente, G-Meter-Seite, Einstellungsliste, jeweils mit Darstellungsfehlern
 - OBD2-Stecker im Hotspot: Spannung, DPF-Werte, Suche nach Steuergeräten
 - Installieren und Aktualisieren über ein SD-Kartenmenü
+- das Vorbild in seiner jetzigen Form (31.12.2026): die Seiten, die Einstellungen in der Menüliste des MMI, die Bilder nach dem Neustart, siehe [docs/10](docs/10-neuer-stand.md)
 
 **Nur am Rechner geprüft:**
 
-- der letzte Stand des Vorbilds als Ganzes: **nie im Auto gelaufen**
+- die letzte Korrektur am Vorbild (das Rad auf den Einstellungsseiten) und das Aussehen des Aufklappfelds
 - der Quelltext in `vorlage/`: übersetzt und mit zwei kurzen Tests geprüft, **nie im Auto**
 - spätere Korrekturen an der Darstellung, Fehlerspeicher-Seite, Fehlersuche mit Flow Control
 - Schutzsperren (im Auto nie ausgelöst), "Vorherige Version" und "Deinstallieren"
@@ -149,7 +153,7 @@ In den Dokumenten steht **im Auto erprobt** ([Auto]), **nur am Rechner geprüft*
 
 - jede andere Firmware und jedes andere Fahrzeug
 - Rückweg, wenn die Oberfläche nicht mehr startet
-- Vorzeichen und Einheiten mancher Werte (z. B. G-Meter, Ladedruck)
+- Einheit und Skala des Ladedrucks, Vorzeichen der rohen G-Werte
 - offenes Problem: Mit geladenem Jar ging das MMI nach dem Öffnen der Tür rund 6 Sekunden später aus. Ursache unbekannt.
 
 ## Grundsätze
@@ -176,6 +180,6 @@ Dieses Projekt ist nicht mit Audi oder Volkswagen verbunden. Genannte Namen und 
 
 Notes and Java building blocks (documentation in German) for building your **own** jar, with the help of an AI, that adds a "Performance" menu (live gauges, G-meter, DPF/oil values, read-only fault reader, settings) to an Audi MIB2 High head unit. No ready-made jar and no Audi files are included.
 
-**Warning:** a faulty jar can brick the infotainment system. Use at your own risk. Tested on a single unit only (MHI2Q_ER_AUG22_P5092, MU1329, Audi A4 B9 2.0 TDI). Earlier versions ran in the car; the newest source and the template code here have only been checked on a computer. Read-only by design: no clearing of fault codes. OBD identifiers and formulas largely come from OBDb (CC BY-SA 4.0), shortened and rearranged.
+**Warning:** a faulty jar can brick the infotainment system. Use at your own risk. Tested on a single unit only (MHI2Q_ER_AUG22_P5092, MU1329, Audi A4 B9 2.0 TDI). The reference jar ran in the car (31 December 2026); the template code here has only been checked on a computer. Everything published here is read-only by design: no clearing of fault codes. OBD identifiers and formulas largely come from OBDb (CC BY-SA 4.0), shortened and rearranged.
 
 In cooperation with DEB and LuKa_dev. Free software for the community - must NEVER be sold.

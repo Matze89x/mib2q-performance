@@ -54,7 +54,7 @@ final class LiveValues {
         set(TORQUE, d.currentTorque, -2000f, 3000f);
         set(POWER, d.currentOutputPower, -1000f, 2000f);
         set(ACC_LON, d.longitudinalAcceleration, -50f, 50f);
-        set(ACC_LAT, d.lateralAcceleration, -50f, 50f);
+        set(ACC_LAT, d.lateralAcceleration * GForce.G, -50f, 50f);   /* quer kommt schon in g, laengs in m/s2 */
         GForce.sample(VALUE[ACC_LON], VALUE[ACC_LAT]);    /* Hoechstwerte */
         FsSettings.sample(VALUE[BOOST], Float.NaN);
     }
